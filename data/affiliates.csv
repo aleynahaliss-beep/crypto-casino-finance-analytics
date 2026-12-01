@@ -1,0 +1,4 @@
+affiliate_id,affiliate_name,deal_type,cpa_usd,rev_share_pct
+AFF01,Alpha Media,hybrid,120,0.25
+AFF02,Bravo Partners,rev_share,0,0.35
+AFF03,Charlie Network,hybrid,200,0.4

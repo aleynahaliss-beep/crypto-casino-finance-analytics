@@ -1,0 +1,6 @@
+status,transactions,pct_of_transactions,value_usd,platform_minus_onchain_usd,action
+amount_mismatch,203,0.46,23569.0,2549.0,Adjust balance to on-chain amount
+insufficient_confirmations,175,0.4,16853.0,0.0,Tighten credit rule: wait for required confirmations
+onchain_not_credited,131,0.3,15606.0,-15606.0,Match to player and credit: complaint and chargeback risk
+missing_onchain,143,0.32,14199.0,14199.0,Freeze and investigate: credit without funds (bug or fraud)
+matched,43422,98.52,4594834.0,0.0,No action

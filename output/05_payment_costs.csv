@@ -1,0 +1,8 @@
+part,network,asset,deposits,volume_usd,avg_deposit_usd,fees_usd,fee_per_deposit_usd,fee_pct_of_volume,annual_saving_usd
+A: cost by network,ERC20,USDC,4390,453503.0,103.3,30349.0,6.91,6.69,
+A: cost by network,ERC20,USDT,8790,917287.0,104.36,60805.0,6.92,6.63,
+A: cost by network,BITCOIN,BTC,6925,749290.0,108.2,28903.0,4.17,3.86,
+A: cost by network,TRC20,USDT,20225,2156639.0,106.63,30874.0,1.53,1.43,
+A: cost by network,POLYGON,USDC,3613,372736.0,103.17,1672.0,0.46,0.45,
+B: reroute ERC20 < $500,ERC20,USDT,8605,,,59034.0,6.86,,46467.0
+B: reroute ERC20 < $500,ERC20,USDC,4313,,,29611.0,6.87,,27819.0
